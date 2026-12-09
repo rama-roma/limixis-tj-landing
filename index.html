@@ -32,10 +32,10 @@
   <symbol id="i-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
 </svg>
 
-<header class="site-header" id="top">
+<header class="site-header light" id="top">
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Limixis, на главную">
-      <img src="assets/img/logo-ig.jpg" width="44" height="44" alt="">
+      <span class="logo-mark" aria-hidden="true">L</span>
       <span>Limixis</span>
     </a>
     <nav class="nav" id="nav" aria-label="Основное меню">
@@ -56,10 +56,9 @@
 <main>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero light">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="pill reveal"><svg class="ic"><use href="#i-store"/></svg>Мультибрендовый магазин косметики</p>
       <h1 class="reveal d1">Косметика 50+ брендов в одном месте</h1>
       <p class="lead reveal d2">Уход, макияж и корейская косметика от проверенных брендов. Два магазина: Душанбе и Худжанд. Открыты каждый день с 09:00 до 22:00.</p>
       <div class="actions reveal d3">
@@ -74,8 +73,8 @@
     </div>
 
     <div class="hero-art">
-      <div class="art-block art-teal" data-speed="0.04"></div>
-      <div class="art-block art-indigo" data-speed="-0.03"></div>
+      <figure class="art-block art-teal" data-speed="0.04"><img src="assets/img/table1.jpg" alt="Средства для ухода на мраморной подставке"></figure>
+      <figure class="art-block art-indigo" data-speed="-0.03"><img src="assets/img/mist1.jpg" alt="Увлажняющие спреи для лица"></figure>
       <figure class="art-main reveal-img" data-speed="0.02">
         <img src="assets/img/drop.jpg" alt="Капля сыворотки из пипетки над стеклянным флаконом" fetchpriority="high">
       </figure>
@@ -91,7 +90,7 @@
 </section>
 
 <!-- BRANDS -->
-<section class="section" id="brands">
+<section class="section light bg-white" id="brands">
   <div class="wrap">
     <header class="sec-head">
       <h2 class="reveal">Бренды, которые стоят на наших полках</h2>
@@ -100,25 +99,25 @@
 
     <div class="brand-grid">
       <a class="brand-card reveal" href="https://www.instagram.com/limixis_tj/" target="_blank" rel="noopener">
-        <span class="mono">AV</span>
+        <span class="logo-tile"><img src="assets/brands/artvisage.svg" alt="" width="200" height="24"></span>
         <h3>Art Visage</h3>
         <span class="tag">Уход и макияж</span>
         <svg class="ic go"><use href="#i-arrow"/></svg>
       </a>
       <a class="brand-card reveal d1" href="https://www.instagram.com/limixis_tj/" target="_blank" rel="noopener">
-        <span class="mono">Sh</span>
+        <span class="logo-tile"><img src="assets/brands/shik.svg" alt="" width="160" height="21"></span>
         <h3>Shik</h3>
         <span class="tag">Макияж</span>
         <svg class="ic go"><use href="#i-arrow"/></svg>
       </a>
       <a class="brand-card reveal d2" href="https://www.instagram.com/limixis_tj/" target="_blank" rel="noopener">
-        <span class="mono">Pu</span>
+        <span class="logo-tile"><img src="assets/brands/pusy.svg" alt="" width="140" height="58"></span>
         <h3>Pusy</h3>
         <span class="tag">Уход</span>
         <svg class="ic go"><use href="#i-arrow"/></svg>
       </a>
       <a class="brand-card reveal d3" href="https://www.instagram.com/limixis_tj/" target="_blank" rel="noopener">
-        <span class="mono">Je</span>
+        <span class="logo-tile"><span class="wm">Jelai</span></span>
         <h3>Jelai</h3>
         <span class="tag">Уход</span>
         <svg class="ic go"><use href="#i-arrow"/></svg>
@@ -141,7 +140,7 @@
 </section>
 
 <!-- CATALOG -->
-<section class="section section-alt" id="catalog">
+<section class="section section-alt dark" id="catalog">
   <div class="wrap">
     <header class="sec-head">
       <h2 class="reveal">Подберите уход под вашу задачу</h2>
@@ -151,40 +150,37 @@
     <div class="cat-grid">
       <article class="cat cat-photo cat-a reveal">
         <img src="assets/img/lotion.jpg" alt="Нанесение крема на руки" loading="lazy">
-        <div class="cat-body"><svg class="ic"><use href="#i-drop"/></svg><h3>Для сухой кожи</h3><p>Кремы, сыворотки и средства с интенсивным увлажнением.</p></div>
+        <div class="cat-body"><h3>Для сухой кожи</h3><p>Кремы, сыворотки и средства с интенсивным увлажнением.</p></div>
       </article>
-      <article class="cat cat-solid cat-b reveal d1">
-        <svg class="ic"><use href="#i-percent"/></svg>
-        <h3>Скидки</h3>
-        <p>Актуальные акции на любимые бренды.</p>
+      <article class="cat cat-photo cat-b reveal d1">
+        <img src="assets/img/sets1.jpg" alt="Косметика и сумки с покупками на коралловом фоне" loading="lazy">
+        <div class="cat-body"><h3>Скидки</h3><p>Актуальные акции на любимые бренды.</p></div>
       </article>
       <article class="cat cat-photo cat-c reveal d2">
         <img src="assets/img/serum.jpg" alt="Флакон сыворотки среди стеклянных капель" loading="lazy">
-        <div class="cat-body"><svg class="ic"><use href="#i-heart"/></svg><h3>От прыщей</h3><p>Средства для проблемной кожи.</p></div>
+        <div class="cat-body"><h3>От прыщей</h3><p>Средства для проблемной кожи.</p></div>
       </article>
-      <article class="cat cat-outline cat-d reveal">
-        <svg class="ic"><use href="#i-gift"/></svg>
-        <h3>Наборы</h3>
-        <p>Готовые наборы для себя и в подарок.</p>
+      <article class="cat cat-photo cat-d reveal">
+        <img src="assets/img/tubes.jpg" alt="Подарочный набор с тубами и бомбочкой для ванны" loading="lazy">
+        <div class="cat-body"><h3>Наборы</h3><p>Готовые наборы для себя и в подарок.</p></div>
       </article>
       <article class="cat cat-photo cat-e reveal d1">
         <img src="assets/img/makeup.jpg" alt="Косметика в розовых тонах, раскладка" loading="lazy">
-        <div class="cat-body"><svg class="ic"><use href="#i-heart"/></svg><h3>Макияж</h3><p>Тон, помады, кисти и всё для образа.</p></div>
+        <div class="cat-body"><h3>Макияж</h3><p>Тон, помады, кисти и всё для образа.</p></div>
       </article>
-      <article class="cat cat-outline cat-f reveal d2">
-        <svg class="ic"><use href="#i-drop"/></svg>
-        <h3>Спреи и лосьоны</h3>
-        <p>Лёгкие формулы для ежедневного ухода.</p>
+      <article class="cat cat-photo cat-f reveal d2">
+        <img src="assets/img/mist1.jpg" alt="Увлажняющие спреи для лица" loading="lazy">
+        <div class="cat-body"><h3>Спреи и лосьоны</h3><p>Лёгкие формулы для ежедневного ухода.</p></div>
       </article>
     </div>
   </div>
 </section>
 
 <!-- ABOUT -->
-<section class="section" id="about">
+<section class="section light" id="about">
   <div class="wrap about-grid">
     <div class="about-media">
-      <figure class="reveal-img"><img src="assets/img/black.jpg" alt="Женщина наносит сыворотку из пипетки" loading="lazy"></figure>
+      <figure class="reveal-img"><img src="assets/img/lotions.jpg" alt="Средства для ухода на мраморной подставке с сухоцветами" loading="lazy"></figure>
       <figure class="about-small reveal-img d2" data-speed="-0.04"><img src="assets/img/ordinary.jpg" alt="Средства для ухода и лепестки на столе" loading="lazy"></figure>
     </div>
     <div class="about-copy">
@@ -200,7 +196,7 @@
 </section>
 
 <!-- STORES -->
-<section class="section section-alt" id="stores">
+<section class="section section-alt light" id="stores">
   <div class="wrap">
     <header class="sec-head">
       <h2 class="reveal">Два магазина, один стандарт</h2>
@@ -236,7 +232,7 @@
 </section>
 
 <!-- CONTACTS -->
-<section class="section" id="contacts">
+<section class="section dark" id="contacts">
   <div class="wrap">
     <header class="sec-head">
       <h2 class="reveal">Свяжитесь с нами</h2>
@@ -265,9 +261,9 @@
 
 </main>
 
-<footer class="site-footer">
+<footer class="site-footer light">
   <div class="wrap foot">
-    <a class="brand" href="#top"><img src="assets/img/logo-ig.jpg" width="44" height="44" alt=""><span>Limixis</span></a>
+    <a class="brand" href="#top"><span class="logo-mark" aria-hidden="true">L</span><span>Limixis</span></a>
     <p>Мультибрендовый магазин косметики. Душанбе и Худжанд. Ежедневно 09:00–22:00.</p>
     <a class="to-top" href="#top" aria-label="Наверх"><svg class="ic"><use href="#i-up"/></svg></a>
   </div>
