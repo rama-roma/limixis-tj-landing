@@ -288,3 +288,9 @@ a.brand-more:hover{background:var(--color-teal-soft);border-color:transparent}
 .art-chip{left:-2%;top:44%}
 .art-small{right:-3%}
 @media (max-width:640px){.art-chip{left:0;top:40%}.art-indigo{display:none}}
+
+/* official logo (Instagram profile mark) */
+.logo-img{width:60px;height:60px;border-radius:16px;object-fit:cover;box-shadow:0 6px 18px rgba(46,74,134,.3);image-rendering:auto}
+.brand{gap:.85rem}
+.site-footer .logo-img{width:52px;height:52px}
+@media (max-width:640px){.logo-img{width:52px;height:52px}}
